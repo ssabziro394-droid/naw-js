@@ -1,0 +1,12 @@
+.kuti {
+    width: 300px;
+    border: 1px solid gray;
+    text-align: center
+}
+.img{
+    width: 100%;
+}
+.box{
+    display: flex;
+    gap: 60px;
+}
